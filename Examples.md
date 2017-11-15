@@ -1,5 +1,5 @@
 ## Simple chat logger
-```
+```sourcepawn
 #include <sourcemod>
 #include <discord_extended>
 
