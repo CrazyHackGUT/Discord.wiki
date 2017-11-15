@@ -1,4 +1,4 @@
-## Preamble
+# Preamble
 **[Discord] Core** provides a really simple API for third-party plugins if they need send some data in Discord.
 
 _But remember_: **Discord have some limitations for WebHooks**. Do not send 10 messages in second, for example.
