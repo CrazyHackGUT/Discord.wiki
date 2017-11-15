@@ -1,3 +1,6 @@
+## Preamble
+See our API [here](https://github.com/CrazyHackGUT/Discord/wiki/API).
+
 ## Simple chat logger
 ```sourcepawn
 #include <sourcemod>
