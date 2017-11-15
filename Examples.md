@@ -1,4 +1,4 @@
-## Preamble
+# Preamble
 See our API [here](https://github.com/CrazyHackGUT/Discord/wiki/API), if you need all function names.
 And don't remember include `discord_extended` before using!
 
