@@ -14,4 +14,4 @@ _But remember_: **Discord have some limitations for WebHooks**. Do not send 10 m
 - **Discord_SetTitle(const char, const char, any ...)** - Installs a new title for embed object. Accepts a multiple params: URL for title (leave empty, if you don't need create link from title), formatting rules for title and arguments for formatting.
 - **Discord_AddField(const char, const char, bool)** - Add a field in embed object. If embed object not created, creates him. Accepts three params: Title for field, text, and flag for inlining with the previous field.
 
-See examples for more information.
+See our [examples](https://github.com/CrazyHackGUT/Discord/wiki/Examples).
