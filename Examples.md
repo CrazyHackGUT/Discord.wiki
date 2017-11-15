@@ -1,5 +1,6 @@
 ## Preamble
-See our API [here](https://github.com/CrazyHackGUT/Discord/wiki/API).
+See our API [here](https://github.com/CrazyHackGUT/Discord/wiki/API), if you need all function names.
+And don't remember include `discord_extended` before using!
 
 ## Simple chat logger
 ```sourcepawn
@@ -15,12 +16,18 @@ public void OnPluginStart() {
 }
 
 public Action OnClientUseChat(int iClient, const char[] szCommand, int iArgCount) {
+    if (iClient == 0) {
+        // ignore server messages
+        return Plugin_Continue;
+    }
+
     char szMessage[256];
     char szBuffer[32];
     GetCmdArgString(szMessage, sizeof(szMessage));
 
     Discord_StartMessage();
     Discord_SetUsername("Chat Logger");
+    Discord_SetColor(0x424BFF);
 
     /**
      * @section Sender name.
