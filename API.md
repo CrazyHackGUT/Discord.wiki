@@ -14,4 +14,9 @@ _But remember_: **Discord have some limitations for WebHooks**. Do not send 10 m
 - **Discord_SetTitle(const char, const char, any ...)** - Installs a new title for embed object. Accepts a multiple params: URL for title (leave empty, if you don't need create link from title), formatting rules for title and arguments for formatting.
 - **Discord_AddField(const char, const char, bool)** - Add a field in embed object. If embed object not created, creates him. Accepts three params: Title for field, text, and flag for inlining with the previous field.
 
+These natives added in [v1.0.2](https://github.com/CrazyHackGUT/Discord/commit/33749e394f400dfb0fada257b87d8fb05b61ee42)
+- **Discord_WebHookExists(const char)** - Checks for webhook availability.
+- **Discord_ReloadConfig()** - Reloads a core webhook configuration.
+- **Discord_BindWebHook(const char, const char)** - Manually setups a webhook URL. This is can be helpful for a plugin-specific webhooks. Also, remember: This function protects already created webhooks. **You can't replace existing webhook.**
+
 See our [examples](https://github.com/CrazyHackGUT/Discord/wiki/Examples).
