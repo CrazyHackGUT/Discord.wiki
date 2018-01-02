@@ -46,7 +46,7 @@ public Action OnClientUseChat(int iClient, const char[] szCommand, int iArgCount
     /**
      * @section Chat message.
      */
-    Discord_AddField("Chat Type", (szCommand[3] == '_' ? "Command" : "Global"), false);
+    Discord_AddField("Chat Type", (szCommand[3] == '_' ? "Team" : "Global"), false);
     Discord_AddField("Text", szMessage, false);
     Discord_EndMessage("chat_logger", true); // send message on webhook "chat_logger"
 
